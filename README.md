@@ -1,6 +1,6 @@
 #  Portfolio Angel - Next.js Demo
 
-Demo técnica creada para aprender **Next.js** y **Three.js**. Es un proyecto práctico donde desarrollo el portfolio de un compañero de DAM, enfocándome en rendimiento y animaciones fluidas.
+Demo técnica creada para aprender **Next.js** y **Three.js**. Es un proyecto práctico donde desarrollo el portfolio de un compañero de DAM, enfocándome en rendimiento y animaciones fluidas usando y modificando una plantilla encontrado en una página de recursos de next.js.
 
 ##  Tech Stack
 * **Core:** Next.js (App Router) + TypeScript.
